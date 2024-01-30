@@ -110,6 +110,22 @@ export class Calculator {
     }
   }
 
+  cube(): void {
+    if (
+      this.overwrite ||
+      this.lcd === "Infinity" ||
+      this.lcd === "-Infinity" ||
+      this.lcd === "NaN"
+    ) {
+      this.lcd = isNaN(parseFloat(this.lcd)) ? "NaN" : this.lcd;
+      this.overwrite = false;
+    } else if (this.lcd !== "0") {
+      let num = parseFloat(this.lcd);
+      num = Math.pow(num, 3);
+      this.lcd = num.toString();
+    }
+  }
+
   percentage(): void {
     if (
       this.overwrite ||
