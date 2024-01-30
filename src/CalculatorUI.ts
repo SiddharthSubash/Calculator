@@ -43,12 +43,12 @@ export class CalculatorUI extends Calculator {
   }
 
   cube(): void{
-    super.equals();
+    super.cube();
     this.lcdDisplay.innerHTML = this.lcd.toString();
   }
 
   percentage():void{
-    super.equals();
+    super.percentage();
     this.lcdDisplay.innerHTML =this.lcd.toString();
   }
 
